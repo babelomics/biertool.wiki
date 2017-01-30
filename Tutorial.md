@@ -1,3 +1,32 @@
 Biertool is the new interface for the variant prioritization tool.
 
-This section explains how to use  main tasks for [Biertool.
+This section explains how to use  main tasks for Biertool.
+ - On the right top of home page, there are two buttons _Login_ and _Sign up_, and a help option that contains: _documentation_ and _tutorial_.
+
+![biertool_login](images/new/biertool_login.png)
+
+- After logging in, other options can be visualized on the top of main page.
+
+![biertool_home](images/new/biertool_home.png)
+
+ - To create a new account in Biertool, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields.
+It is free. Once your account is created you can log in into a private session. All the files you upload will be saved there and will appear in the next session.
+ - We'll see the different functionalities of the tool.
+
+
+### Loading Files
+From _Study Browser_ you can:
+- Create a Project
+- Create a Study
+- Upload Files: The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
+
+![biertool_upload](images/new/biertool_upload.png)
+
+You must click in Upload button and a new window will open. You can choose a VCF file and wait to finish the validation. If there is no errors in your file,then you can click in Upload and the VCF will load and begin automatic indexing. If there are one or more errors can not load the file, you must correct the errors shown in errors tab. If there is more than hundred errors, validation is stopped automatically. There is also a stop button and a revalidate button.
+
+![biertool_indexing](images/new/biertool_indexing.png)
+
+### Select Samples or Select a Family 
+   - After uploading VCF file, you have two options:
+* You can select one or more Samples_ from one or more VCF in READY status to see them in _Variant Browser_.
+* You can select a _Family_ to see it in _Variant Browser_.
