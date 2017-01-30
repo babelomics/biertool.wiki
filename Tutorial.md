@@ -28,5 +28,5 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 ### How does Biertool work?
    - After uploading VCF file, you have two options:
-* You can select one or more Samples_ from one or more VCF in READY status to see them in _Variant Browser_.
+* You can select one or more _Samples_ from one or more VCF in READY status to see them in _Variant Browser_.
 * You can select a _Family_ to see it in _Variant Browser_.
