@@ -46,7 +46,7 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 
 ### Variant Browser
-    -After select samples or a family, you can see them in _Variant Browser_.
+    - After select samples or a family, you can see them in _Variant Browser_.
 
 ![biertool_variant_browser](images/biertool_variant_browser.png)
 
