@@ -40,17 +40,17 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 ![biertool_connect_family](images/biertool_connect_family.png)
 
-*You can manage the family and preview conections in a _Family Tree_. When the family is conected, you can save it and then the family is saved in _Families_ tab. 
+* You can manage the family and preview conections in a _Family Tree_. When the family is conected, you can save it and then the family is saved in _Families_ tab. 
 
 ![biertool_manage_family](images/biertool_manage_family.png)
 
 
 ### Variant Browser
-    - After select samples or a family, you can see them in _Variant Browser_.
+   - After select samples or a family, you can see them in _Variant Browser_.
 
 ![biertool_variant_browser](images/biertool_variant_browser.png)
 
-    - This is a general first view of detected variants. Next step for each user is defining his own strategy of filtering according to his interests.
+   - This is a general first view of detected variants. Next step for each user is defining his own strategy of filtering according to his interests.
 
 
 ### Contact
