@@ -28,5 +28,17 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 ### How does Biertool work?
    - After uploading VCF file, you have two options:
-* You can select one or more _Samples_ from one or more VCF in READY status to see them in _Variant Browser_.
-* You can select a _Family_ to see it in _Variant Browser_.
+* You can select one or more samples, in _Samples_ tab, from one or more VCF in READY status to see them in _Variant Browser_.
+
+![biertool_select_samples](images/biertool_select_samples.png)
+
+* You can select a family, in _Family_ tab, to see it in _Variant Browser_.
+
+![biertool_select_family](images/biertool_select_family.png)
+
+   - For **Create a Family** you must select one or more _Samples_ from one or more VCF in READY status and click in _Connect Family_:
+
+![biertool_connect_family](images/biertool_connect_family.png)
+
+*You can manage the family and preview conections in a _Family Tree_. When the family is conected, you can save it and then the family is saved in _Families_ tab. 
+
