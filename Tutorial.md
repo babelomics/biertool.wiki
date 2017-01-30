@@ -17,7 +17,7 @@ It is free. Once your account is created you can log in into a private session. 
 ### Loading Files
 From _Study Browser_ you can:
 - Create a Project
-- Create a Study
+- Create a Study: You can choose the study type: Family, Case/Control, Paired... Each study type will has different priorization options (filters) in Variant Browser. Only in Family study type it's posible manage and connect families.
 - Upload Files: The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
 
 ![biertool_upload](images/biertool_upload.png)
