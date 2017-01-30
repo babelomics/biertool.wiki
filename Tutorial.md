@@ -26,7 +26,7 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 ![biertool_indexing](images/biertool_indexing.png)
 
-### How does Biertool work?
+### Select Samples or Connect and select a family
    - After uploading VCF file, you have two options:
 * You can select one or more samples, in _Samples_ tab, from one or more VCF in READY status to see them in _Variant Browser_.
 
@@ -45,3 +45,13 @@ You must click in Upload button and a new window will open. You can choose a VCF
 ![biertool_manage_family](images/biertool_manage_family.png)
 
 
+### Variant Browser
+    - After select samples or a family, you can see them in _Variant Browser_.
+
+![biertool_variant_browser](images/biertool_variant_browser.png)
+
+    - This is a general first view of detected variants. Next step for each user is defining his own strategy of filtering according to his interests.
+
+
+### Contact
+To report an error or suggestion, please contact us at: babelomics@cipf.es
