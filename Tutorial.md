@@ -53,5 +53,82 @@ You must click in Upload button and a new window will open. You can choose a VCF
    - This is a general first view of detected variants. Next step for each user is defining his own strategy of filtering according to his interests.
 
 
+### Filtering options
+There are several filters to define the best strategy of variant selection. It is possible to choose one or more of several filtering options at the same time: 
+
+ - **Segregation**: This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. Biertool also manages efficiently _missing values_ (by default Biertool shows variants with 0 missing values for genotypes, but you can modify this parameter). We only have to select the possible genotypes for each sample.
+
+![biertool_segregation](images/filters/biertool_segregation.png)
+
+ - **Somatic**: You can choose Somatic or Germinal samples and search intersection.
+
+![biertool_somatic](images/filters/biertool_somatic.png)
+
+ - **Position**:
++ Region: Several possibilities to define a region:
+       - _Only one chromosomal region_: 1:1-10000000  
+       - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
+       - _Some chromosomes_(separated by comma): 4,5,8 
++ Gene: Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
++ SNPId: Example: rs9988179,rs140361978 (separated by comma)
+
+![biertool_position](images/filters/biertool_position.png)
+
+ - **Type**: SNV, INDEL, CNV, MNV, SV
+
+![biertool_type](images//filters/biertool_type.png)
+
+ - **Population frequencies**: This filter is based on known population frequencies, including several subpopulations:
++ 1000 Genomes Phase 3: [1000 Genomes](http://www.1000genomes.org/)
++ ESP 6500: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) 
++ ExAC: [Exome Aggregation Consortium] (http://exac.broadinstitute.org/)
+
+![biertool_freqs](images/filters/biertool_freqs.png)
+
+ - **Protein substitution scores**:
++ [SIFT](http://sift.jcvi.org/)
++ [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)
++ [CADD](http://cadd.gs.washington.edu/)
+
+![biertool_scores](images/filters/biertool_scores.png)
+
+ - **Conservation**: Set pathogenicity thresholds.
++ PhastCons is a program for identifying evolutionarily conserved elements in a multiple alignment, given a phylogenetic tree.
++ PhyloP scores measure evolutionary conservation at individual alignment sites
+
+![biertool_conservation](images/filters/biertool_conservation.png)
+
+ - **Consequence types**: Effect. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). It is possible uncheck or selecting several effects at the same time. The terms are sorted by the [IMPACT] (http://www.ensembl.org/Help/Glossary?id=535) rating of the severity of the variant consequence (high, moderate, low or modifier).
+
+![biertool_CT](images/filters/biertool_CT.png)
+
+ - **Gene ontology**: [GO] (http://geneontology.org/)
+
+![biertool_GO](images/filters/biertool_GO.png)
+
+ - **Human Phenotype Ontology**: [HPO] (http://human-phenotype-ontology.github.io/)
+
+![biertool_HPO](images/filters/biertool_HPO.png)
+
+
+### Variant Data
+
+Under the table of variants you can find more information about a selected variant.
+
+- First tab _Overview_ shows a graph about protein substitution scores and conservation scores.
+
+![biertool_overview](images/filters/biertool_overview.png)
+
+- Second tab _Genomic context_ shows the Genome Viewer. 
+
+![biertool_gv](images/filters/biertool_gv.png)
+
+- Third tab _Pop.Frequencies_ shows all frequencies asociated to the selected variant, in table format and in graph format. 
+
+![biertool_popFreq](images/filters/biertool_popFreq.png)
+
+- Fourth tab shows the _Effect_ information for each variant:
+
+
 ### Contact
 To report an error or suggestion, please contact us at: babelomics@cipf.es
