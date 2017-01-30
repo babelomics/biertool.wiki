@@ -46,4 +46,12 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 
 ### Variant Browser
+    -After select samples or a family, you can see them in _Variant Browser_.
 
+![biertool_variant_browser](images/biertool_variant_browser.png)
+
+    - This is a general first view of detected variants. Next step for each user is defining his own strategy of filtering according to his interests.
+
+
+### Contact
+To report an error or suggestion, please contact us at: babelomics@cipf.es
