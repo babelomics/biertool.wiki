@@ -32,7 +32,7 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 ![biertool_select_samples](images/biertool_select_samples.png)
 
-* You can select a family, in _Family_ tab, to see it in _Variant Browser_.
+* You can select a family, in _Family_ tab, to see it in _Variant Browser_. If you double click in the family, you can view the family tree preview. 
 
 ![biertool_select_family](images/biertool_select_family.png)
 
@@ -41,4 +41,7 @@ You must click in Upload button and a new window will open. You can choose a VCF
 ![biertool_connect_family](images/biertool_connect_family.png)
 
 *You can manage the family and preview conections in a _Family Tree_. When the family is conected, you can save it and then the family is saved in _Families_ tab. 
+
+![biertool_manage_family](images/biertool_manage_family.png)
+
 
