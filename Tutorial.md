@@ -141,17 +141,27 @@ Under the table of variants you can find more information about a selected varia
 
 - First tab _Overview_ shows a graph about protein substitution scores and conservation scores.
 
-![biertool_overview](images/filters/biertool_overview.png)
+![biertool_overview](images/data/biertool_overview.png)
 
 - Second tab _Genomic context_ shows the Genome Viewer. 
 
-![biertool_gv](images/filters/biertool_gv.png)
+![biertool_gv](images/data/biertool_gv.png)
 
 - Third tab _Pop.Frequencies_ shows all frequencies asociated to the selected variant, in table format and in graph format. 
 
-![biertool_popFreq](images/filters/biertool_popFreq.png)
+![biertool_popFreq](images/data/biertool_popFreq.png)
 
-- Fourth tab shows the _Effect_ information for each variant:
+- Fourth tab shows the _Phenotype_ information for each variant:
+
+![biertool_phenotype](images/data/biertool_phenotype.png)
+
+- Fifth tab shows the _Effect_ information for each variant:
+
+![biertool_effect](images/data/biertool_effect.png)
+
+- Sixth tab shows the _HPO_ information for each variant:
+
+![biertool_hpoinf](images/data/biertool_hpoinf.png)
 
 
 ### Contact
