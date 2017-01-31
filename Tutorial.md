@@ -58,21 +58,25 @@ There are several filters to define the best strategy of variant selection. It i
 
  - **Segregation**: This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. Biertool also manages efficiently _missing values_ (by default Biertool shows variants with 0 missing values for genotypes, but you can modify this parameter). We only have to select the possible genotypes for each sample.
 
-![biertool_segregation](images/filters/biertool_segregation.png)
+![biertool_inheritance](images/filters/biertool_inheritance.png)
 
  - **Somatic**: You can choose Somatic or Germinal samples and search intersection.
 
 ![biertool_somatic](images/filters/biertool_somatic.png)
 
  - **Position**:
+
+![biertool_position](images/filters/biertool_position.png)
+
 + Region: Several possibilities to define a region:
        - _Only one chromosomal region_: 1:1-10000000  
        - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
        - _Some chromosomes_(separated by comma): 4,5,8 
-+ Gene: Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
-+ SNPId: Example: rs9988179,rs140361978 (separated by comma)
++ Gene: Only variants for a group of genes. Example: BRCA2,PPL (separated by comma). Also you can manage genes in _Gene Panel Browser_.
 
-![biertool_position](images/filters/biertool_position.png)
+![biertool_gene](images/filters/biertool_gene.png)
+
++ SNPId: Example: rs9988179,rs140361978 (separated by comma)
 
  - **Type**: SNV, INDEL, CNV, MNV, SV
 
@@ -83,7 +87,7 @@ There are several filters to define the best strategy of variant selection. It i
 + ESP 6500: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) 
 + ExAC: [Exome Aggregation Consortium] (http://exac.broadinstitute.org/)
 
-![biertool_freqs](images/filters/biertool_freqs.png)
+![biertool_population](images/filters/biertool_population.png)
 
  - **Protein substitution scores**:
 + [SIFT](http://sift.jcvi.org/)
@@ -109,6 +113,12 @@ There are several filters to define the best strategy of variant selection. It i
  - **Human Phenotype Ontology**: [HPO] (http://human-phenotype-ontology.github.io/)
 
 ![biertool_HPO](images/filters/biertool_HPO.png)
+
+ - **Diagnostic by disease**:
+![biertool_disease](images/filters/biertool_disease.png)
+
+ - **Tissue**:
+![biertool_tissues](images/filters/biertool_tissues.png)
 
 
 ### Variant Data
