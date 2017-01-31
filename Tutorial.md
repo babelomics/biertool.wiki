@@ -46,7 +46,15 @@ You must click in Upload button and a new window will open. You can choose a VCF
 
 
 ### Variant Browser
-   - After select samples or a family, you can see them in _Variant Browser_.
+   - After select samples or a family, you can see them in _Variant Browser_. 
+On the left top of the page you can find three buttons: 
+_Filters History_: Save the last twenty filters used.
+_Clear_: Clean filter form.
+_Search_: Apply the filters that are now in the form.
+
+Under the buttons, on the left, you can see the _filter form_ that contains all the Biertool filters. They will be explained in the next section of this tutorial.
+
+On the right, there are all the variants found by your filters. If you select a row in this table, you can view the _Variant Data_ below, that will be explained in following sections.
 
 ![biertool_variant_browser](images/biertool_variant_browser.png)
 
@@ -56,11 +64,13 @@ You must click in Upload button and a new window will open. You can choose a VCF
 ### Filtering options
 There are several filters to define the best strategy of variant selection. It is possible to choose one or more of several filtering options at the same time: 
 
- - **Segregation**: This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. Biertool also manages efficiently _missing values_ (by default Biertool shows variants with 0 missing values for genotypes, but you can modify this parameter). We only have to select the possible genotypes for each sample.
+ - **Inheritance**: (Only it is shown in _Family_ studies) This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. Biertool also manages efficiently _missing values_ (by default Biertool shows variants with 0 missing values for genotypes, but you can modify this parameter). We only have to select the possible genotypes for each sample. 
+
+If you are working with a conected family, you can choose the type of inheritance (dominant, recessive, linked to X or linked to Y) and the genotypes are selected automatically, although you can change this options if you think that it is wrong.
 
 ![biertool_inheritance](images/filters/biertool_inheritance.png)
 
- - **Somatic**: You can choose Somatic or Germinal samples and search intersection.
+ - **Somatic**: (Only it is shown in _Paried_ studies) You can choose Somatic or Germinal samples and search intersection.
 
 ![biertool_somatic](images/filters/biertool_somatic.png)
 
