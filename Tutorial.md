@@ -125,9 +125,13 @@ If you are working with a conected family, you can choose the type of inheritanc
 ![biertool_HPO](images/filters/biertool_HPO.png)
 
  - **Diagnostic by disease**:
+
 ![biertool_disease](images/filters/biertool_disease.png)
 
- - **Tissue**:
+ - **Tissue**: 
+   - http://www.proteinatlas.org/
+   - https://www.ebi.ac.uk/gxa/home
+
 ![biertool_tissues](images/filters/biertool_tissues.png)
 
 
